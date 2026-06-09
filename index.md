@@ -3,9 +3,9 @@
 
 ### Program Guides & Information
 
-- **2026 TRJ Summer Program Guide**: Visual overview of the TRJ summer camp program including camp highlights, activities, and general information for families. (32-page PDF)
-- **TRJ Leaders Guide 2026**: Comprehensive guide for Scoutmasters and adult leaders covering check‑in procedures, camper equipment checklists, campsite assignments, adult supervision policies, commissioner service, and program overview. (54 pages)
-- **TRJ Program Guide (Web)**: Circle Ten Council webpage with current TRJ summer camp program information, updates, and announcements.
+- **2026 TRJ Summer Program Guide (PDF)**: Visual overview of the TRJ summer camp program including camp highlights, activities, and general information for families. [Download PDF](https://www.circleten.org/resources/trj-2026-program-guide.pdf)
+- **TRJ Leaders Guide 2026 (PDF)**: Comprehensive guide for Scoutmasters and adult leaders covering check‑in procedures, camper equipment checklists, campsite assignments, adult supervision policies, commissioner service, and program overview. [Download PDF](https://www.circleten.org/resources/trj-2026-leaders-guide.pdf)
+- **TRJ Program Guide (Web)**: Circle Ten Council webpage with current TRJ summer camp program information, updates, and announcements. [View Web](https://www.circleten.org/trj-2026-program-guide)
 
 ### Classes & Scheduling
 
